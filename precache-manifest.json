@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.16-1617",
+  "version": "2026.12.17-1304",
   "files": [
     "./",
     "favicon.svg",
@@ -10,17 +10,17 @@
     "assets/upsrtc-logo-BINka9ou.png",
     "assets/rc-always-B8y15Qb8.jpg",
     "assets/rc-buttons-BBi2VPA6.jpg",
+    "assets/rc-tab-DPvhu6ht.jpg",
     "assets/rc-check-EnJGm55P.jpg",
     "assets/rc-codes-jFCY4f-4.jpg",
-    "assets/rc-tab-DPvhu6ht.jpg",
     "assets/rc-letter-CdSMJcEe.jpg",
     "assets/rc-scan-Ay17yrUI.jpg",
     "assets/index-vblbCJxT.css",
-    "assets/index-B9hgLAYB.js",
-    "assets/jspdf.es.min-ClJkWPxp.js",
+    "assets/index-DcPsHS0B.js",
+    "assets/jspdf.es.min-DBEbgKcJ.js",
     "assets/html2canvas.esm-CBrSDip1.js",
     "assets/xlsx-D_0l8YDs.js",
     "assets/purify.es-DDpmou9H.js",
-    "assets/index.es-HojMr7mZ.js"
+    "assets/index.es-jIxcsjDk.js"
   ]
 }
